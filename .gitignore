@@ -1,0 +1,44 @@
+# Secrets and local credentials
+token datbricks-powerbi.txt
+*token*
+*.env
+*.key
+*.pem
+*.pfx
+
+# Local caches and temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tmp
+*.log
+~$*
+Thumbs.db
+.DS_Store
+
+# Heavy exported media and compressed backups
+*.mp4
+*.mp3
+*.zip
+
+# Binary deliverables and drafts better shared by release/portfolio link
+*.pbix
+*.docx
+*.pptx
+*.pdf
+
+# Local drafts and loose screenshots
+Novo(a) Documento de Texto.txt
+Captura de tela *.png
+print_com_leendas.docx
+
+# External course/reference material not owned by this project
+00.Lendo+Arquivos+Databricks+-+Free-Edition.ipynb
+00.Lendo+Arquivos+Databricks+-+Free+Edition.ipynb
+01.Transformando+Arquivos+em+Tabelas+Free-+Edition.ipynb
+
+# Databricks / local runtime artifacts
+dbfs/
+spark-warehouse/
+metastore_db/
+derby.log
